@@ -1,0 +1,33 @@
+{
+  "id": "desktop-system-status",
+  "name": "系统状态",
+  "icon": "ri-pulse-line",
+  "version": "1.0.0",
+  "description": "显示CPU、内存或磁盘状态",
+  "type": "component",
+  "entry": "widgets/status/index.html",
+  "group": "desktop_widget",
+  "recommendedSize": {
+    "width": 200,
+    "height": 80
+  },
+  "configSchema": {
+    "monitorType": {
+      "title": "监控项目 (Monitor Item)",
+      "type": "select",
+      "options": [
+        { "value": "cpu", "label": "CPU 使用率" },
+        { "value": "memory", "label": "内存 使用率" },
+        { "value": "disk_c", "label": "C盘 空间" },
+        { "value": "disk_d", "label": "D盘 空间" }
+      ],
+      "default": "cpu"
+    },
+    "showGraph": {
+      "title": "显示曲线图 (Show Graph)",
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "main": "index.js"
+}
