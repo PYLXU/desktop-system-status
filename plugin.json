@@ -16,10 +16,22 @@
       "title": "监控项目 (Monitor Item)",
       "type": "select",
       "options": [
-        { "value": "cpu", "label": "CPU 使用率" },
-        { "value": "memory", "label": "内存 使用率" },
-        { "value": "disk_c", "label": "C盘 空间" },
-        { "value": "disk_d", "label": "D盘 空间" }
+        {
+          "value": "cpu",
+          "label": "CPU 使用率"
+        },
+        {
+          "value": "memory",
+          "label": "内存 使用率"
+        },
+        {
+          "value": "disk_c",
+          "label": "C盘 空间"
+        },
+        {
+          "value": "disk_d",
+          "label": "D盘 空间"
+        }
       ],
       "default": "cpu"
     },
